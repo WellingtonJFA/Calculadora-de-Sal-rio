@@ -1,0 +1,14 @@
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\bin\Debug\net10.0\Calculadora de descontos..exe
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\bin\Debug\net10.0\Calculadora de descontos..deps.json
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\bin\Debug\net10.0\Calculadora de descontos..runtimeconfig.json
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\bin\Debug\net10.0\Calculadora de descontos..dll
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\bin\Debug\net10.0\Calculadora de descontos..pdb
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\obj\Debug\net10.0\Calculadora de descontos..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\obj\Debug\net10.0\Calculadora de descontos..AssemblyInfoInputs.cache
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\obj\Debug\net10.0\Calculadora de descontos..AssemblyInfo.cs
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\obj\Debug\net10.0\Calculadora de descontos..csproj.CoreCompileInputs.cache
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\obj\Debug\net10.0\Calculadora de descontos..dll
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\obj\Debug\net10.0\refint\Calculadora de descontos..dll
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\obj\Debug\net10.0\Calculadora de descontos..pdb
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\obj\Debug\net10.0\Calculadora de descontos..genruntimeconfig.cache
+C:\Users\Futyo\source\repos\Calculadora de descontos\Calculadora de descontos\obj\Debug\net10.0\ref\Calculadora de descontos..dll
